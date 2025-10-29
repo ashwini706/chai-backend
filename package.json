@@ -2,18 +2,16 @@
   "name": "chai-aur-code",
   "version": "1.0.0",
   "description": "a backend at chai aur code channel - youtube",
+  "type":"module",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+"scripts": {
+  "dev": "nodemon -r dotenv/config --experimental-json-modules src/index.js"
+},
   "keywords": [
     "javascript",
     "backend",
     "chai"
   ],
   "author": "Hitesh Choudhary",
-  "license": "ISC",
-  "devDependencies": {
-    "prettier": "^3.6.2"
-  }
+  "license": "ISC"
 }
